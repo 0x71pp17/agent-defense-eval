@@ -1,5 +1,5 @@
 # torch is installed separately from the CPU wheel index; see README.
 # Versions match the runtime recorded in the committed score table.
-transformers==5.17.0
+transformers==5.25.0
 sentencepiece
 protobuf
